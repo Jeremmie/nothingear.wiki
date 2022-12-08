@@ -13,7 +13,7 @@ Créer un site Onepage incluant plusieurs éléments interactifs. Pour ce site (
 Le site doit inclure:
 
 - [ ] un slider
-- [ ] retoucher les vidéos
+- [√] retoucher les vidéos
 - [ ] un menu full screen
 - [ ] de l’interactivité au scroll
 - [ ] une interaction libre (idée: three.js)
